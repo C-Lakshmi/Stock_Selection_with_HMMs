@@ -1,4 +1,4 @@
-# 📈 Stock Selection using Gaussian & Autoregressive HMMs
+#  Stock Selection using Gaussian & Autoregressive HMMs
 
 This project implements and extends the methodology from **Nguyen & Nguyen (2021)** (*Risks* Journal) for regime-based stock selection.  
 The original Gaussian HMM framework in the paper is enhanced using:
@@ -40,7 +40,7 @@ Full list: `requirements.txt`
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### Install Required Libraries
 
